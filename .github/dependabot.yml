@@ -7,8 +7,7 @@ updates:
     open-pull-requests-limit: 10
     rebase-strategy: "auto"
     cooldown:
-      default-days: 3
-      semver-major-days: 7
+      default-days: 7
   - package-ecosystem: docker
     directory: /
     schedule:
@@ -16,5 +15,4 @@ updates:
     open-pull-requests-limit: 10
     rebase-strategy: auto
     cooldown:
-      default-days: 3
-      semver-major-days: 7
+      default-days: 7

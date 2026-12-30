@@ -26,11 +26,11 @@ jobs:
         with:
           ref: refs/tags/${{ inputs.tag || github.ref_name }}
       -
-        name: Pin the last compatible Prism for the existing Ruby 2.7 tag
+        name: Pin source-only Prism for the existing Ruby 2.7 tag
         if: inputs.tag == '1.93.0-ruby2.7'
         run: |
-          sed -i 's/gem install rubocop -v 1.93.0/gem install prism -v 2.1.0 --no-document \&\& gem install rubocop -v 1.93.0/' Dockerfile
-          grep -Fq 'gem install prism -v 2.1.0 --no-document && gem install rubocop -v 1.93.0' Dockerfile
+          sed -i 's/gem install rubocop -v 1.93.0/gem install prism -v 1.9.0 --no-document \&\& gem install rubocop -v 1.93.0/' Dockerfile
+          grep -Fq 'gem install prism -v 1.9.0 --no-document && gem install rubocop -v 1.93.0' Dockerfile
       -
         name: Set up QEMU
         uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1

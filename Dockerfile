@@ -19,7 +19,7 @@ RUN if ruby -e "exit(Gem::Version.new(RUBY_VERSION) < Gem::Version.new('3.1') ? 
     if ruby -e "exit(Gem::Version.new(RUBY_VERSION) < Gem::Version.new('3.0') ? 0 : 1)"; then \
     gem install public_suffix -v 5.1.1 --no-document; \
     gem install json-schema -v 5.2.2 --no-document && \
-    gem install prism -v 2.1.0 --no-document; \
+    gem install prism -v 1.9.0 --no-document; \
     fi && \
     if ruby -e "exit(Gem::Version.new(RUBY_VERSION) < Gem::Version.new('3.3') ? 0 : 1)"; then \
     gem install parallel -v 1.28.0 --no-document; \
